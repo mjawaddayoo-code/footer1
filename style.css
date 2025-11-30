@@ -1,74 +1,52 @@
-
-/* Footer */
-footer {
-    padding: 3.5rem 0;
-    color: rgba(230, 238, 248, 0.9);
-    border-top: 1px solid rgba(255, 255, 255, 0.03);
-    background-color: #0f1724;
+/* footer */
+.footer-contaner{
+    background-color:  #0b1020;
+    height: auto;
+    width: 100%;
+    color: silver;
+    
+    
 }
-
-.container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 1rem;
-}
-
-.row {
-    padding-left: 110px;
+.footer-contanters{
     display: flex;
-    flex-wrap: wrap;
-    gap: 60px;
+    justify-content: center;
+    gap: 40px;
 }
-
-
-       
-.text-center {
+.footer-contanters h3{
     text-align: center;
-    margin-top: 2rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-}
+    color: white;
 
-    /* Media Queries */
+}
+.footer-contanters li,a{
+    text-decoration: none;
+    list-style: none;
+    color: silver;
+    padding-bottom: 5px;
+}
+.footer-paaragf{
+    text-align: center;
+}
+/* Responsive  */
+ @media (max-width: 768px) {
+    .footer-contanters {
+        gap: 20px;
+        flex-direction: column;
+        padding: 10px;
         
-   /* For tablets and smaller devices */
-@media (max-width: 991px) {
-        .col-md-6 {
-            flex: 0 0 100%;
-        }
-            
-        .col-md-3 {
-            flex: 0 0 calc(50% - 1rem);
-        }
-            
-        footer {
-            padding: 2.5rem 0;
-        }
-               .row {
-            gap: 1.5rem;
-            padding-left: 10px;
-        }
+    }
+    .footer-cards {
+        width: 80%; 
+        margin-bottom: 25px;
+    }
+    .footer-contanters h3 {
+        margin-bottom: 10px;
+        font-size: 1.2rem;
+        text-align: start;
+    }
+    .footer-contanters ul {
+        padding: 0;
+    }
+    .footer-contanters li {
+        margin-bottom: 8px;
+    }
 }
-
-        /* For mobile devices */
-@media (max-width: 767px) {
-        .col-md-3 {
-            flex: 0 0 100%;
-        }
-            
-        .row {
-            gap: 1.5rem;
-            padding-left: 10px;
-        }
-            
-        footer {
-            padding: 2rem 0;
-        }
-            
-        .text-center {
-            margin-top: 1.5rem;
-            padding-top: 1rem;
-        }
-        }
-
-     
